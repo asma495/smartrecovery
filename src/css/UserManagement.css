@@ -1,0 +1,443 @@
+/* components/UserManagement.css */
+
+.user-management {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.user-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: #f8f9fa;
+  padding-top: 20px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.user-form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.user-form-container h2 {
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-section h3 {
+  color: #727272;
+  margin-bottom: 15px;
+  font-size: 15px;
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+}
+
+.form-section label {
+  color: #333;
+  margin-bottom: 8px;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+ 
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  color: #555;
+  background-color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.form-section input:focus,
+.form-section select:focus,
+.form-section textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-section textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* 50/50 inline fields */
+.form-section.inline-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inline-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  width: 100%;
+}
+
+/* For form rows (2 columns) */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+/* For sub-fields (wrapped) */
+.sub-fields {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.sub-input {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  color: #555;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* For package fields (3 columns on desktop) */
+.package-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  width: 100%;
+}
+
+.package-fields.three-columns {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.add-now-btn {
+  background: linear-gradient(135deg, #1984ff 0%, #106fff 100%);
+  color: white;
+  padding: 14px 35px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 25px;
+  align-self: center;
+  min-width: 180px;
+  box-shadow: 0 4px 12px rgba(25, 132, 255, 0.2);
+  box-sizing: border-box;
+}
+
+.add-now-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+}
+
+.add-now-btn:active {
+  transform: translateY(0);
+}
+
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e0e0e0;
+  width: 100%;
+}
+
+.user-header h1 {
+  color: #333;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* User Drop & Icon Styles */
+.user-drop {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0 30px;
+  padding: 20px;
+  width: 100%;
+}
+
+.user-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #66c0ea56 0%, #20cbe957 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.user-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.edit-icon {
+  font-size: 32px;
+  color: white;
+  transition: all 0.3s ease;
+  z-index: 2;
+  position: relative;
+}
+
+.user-img:hover .edit-icon {
+  transform: scale(1.1);
+  color: #f8f9fa;
+}
+
+/* Responsive Design */
+
+/* Tablet (768px - 1024px) */
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+  
+  .main-content {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+  
+  .user-content {
+    padding: 15px;
+    padding-top: 15px;
+    width: 100%;
+  }
+  
+  .user-form-container {
+    padding: 20px;
+    margin: 0 10px;
+    width: calc(100% - 20px);
+  }
+  
+  .user-header h1 {
+    font-size: 22px;
+  }
+  
+  .form-row {
+    gap: 15px;
+    grid-template-columns: 1fr;
+  }
+  
+  .inline-inputs {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  
+  .package-fields {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  
+  .package-fields.three-columns {
+    grid-template-columns: 1fr;
+  }
+  
+  .sub-fields {
+    gap: 10px;
+    flex-direction: column;
+  }
+  
+  .sub-input {
+    min-width: 100%;
+    width: 100%;
+  }
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+  .user-content {
+    padding: 12px;
+    padding-top: 70px;
+    width: 100%;
+  }
+  
+  .user-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding-bottom: 15px;
+  }
+  
+  .user-header h1 {
+    font-size: 20px;
+    width: 100%;
+  }
+  
+  .header-actions {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .inline-inputs {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  
+  .package-fields {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  
+  .package-fields.three-columns {
+    grid-template-columns: 1fr;
+  }
+  
+  .sub-fields {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .sub-input {
+    min-width: 100%;
+    width: 100%;
+  }
+  
+  .form-section input,
+  .form-section select,
+  .form-section textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+    width: 100%;
+  }
+  
+  .user-form-container {
+    padding: 15px;
+    margin: 0 5px;
+    border-radius: 8px;
+    width: calc(100% - 10px);
+  }
+  
+  .user-form {
+    gap: 15px;
+    width: 100%;
+  }
+  
+  .form-section h3 {
+    font-size: 14px;
+  }
+  
+  .add-now-btn {
+    padding: 12px 30px;
+    font-size: 15px;
+    min-width: 160px;
+    width: 100%;
+    max-width: 250px;
+  }
+  
+  .user-img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .edit-icon {
+    font-size: 28px;
+  }
+  
+  .user-drop {
+    margin: 15px 0 20px;
+    padding: 15px;
+  }
+}
+
+/* Small Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .user-content {
+    padding: 10px;
+    padding-top: 70px;
+  }
+  
+  .user-form-container {
+    padding: 12px;
+    width: calc(100% - 8px);
+  }
+  
+  .user-header h1 {
+    font-size: 18px;
+  }
+  
+  .form-section input,
+  .form-section select,
+  .form-section textarea {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  
+  .add-now-btn {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+  
+  .user-img {
+    width: 70px;
+    height: 70px;
+    border-width: 3px;
+  }
+  
+  .edit-icon {
+    font-size: 24px;
+  }
+}
